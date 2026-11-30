@@ -1,0 +1,15 @@
+S001 weighted role@5: 0.8 baseline role@5: 0.2
+S002 weighted role@5: 1.0 baseline role@5: 0.6
+S003 weighted role@5: 1.0 baseline role@5: 0.4
+S004 weighted role@5: 1.0 baseline role@5: 1.0
+S005 weighted role@5: 1.0 baseline role@5: 0.8
+S006 weighted role@5: 1.0 baseline role@5: 0.8
+S007 weighted role@5: 1.0 baseline role@5: 0.8
+S008 weighted role@5: 1.0 baseline role@5: 1.0
+S009 weighted role@5: 1.0 baseline role@5: 0.0
+S010 weighted role@5: 1.0 baseline role@5: 0.8
+S011 weighted role@5: 1.0 baseline role@5: 0.4
+S012 weighted role@5: 1.0 baseline role@5: 0.6
+S013 weighted role@5: 0.8 baseline role@5: 0.2
+S014 weighted role@5: 0.6 baseline role@5: 0.0
+S015 weighted role@5: 1.0 baseline role@5: 1.0
