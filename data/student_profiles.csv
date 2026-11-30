@@ -1,0 +1,16 @@
+student_id,major,graduation_year,skills,preferred_role,preferred_location,preferred_season,experience_level,requires_sponsorship,is_synthetic
+S001,Data Science & AI,2027,Excel;Power BI;Tableau,Data Analyst,"Miami, FL",Summer 2027,Beginner,No,True
+S002,Statistics,2028,Statistics;Machine Learning;SQL;Python;R,Data Scientist,"Fort Lauderdale, FL",Fall 2027,Intermediate,Yes,True
+S003,Computer Science,2029,Git;SQL,Software Engineer,"Orlando, FL",Spring 2027,Beginner,Not specified,True
+S004,Cybersecurity,2027,Linux;Security;Python;Wireshark,Cybersecurity Analyst,Remote,Summer 2027,Intermediate,No,True
+S005,Marketing,2028,SQL;Excel;Marketing;Tableau;Google Analytics,Marketing Analyst,"Atlanta, GA",Fall 2027,Beginner,Yes,True
+S006,Finance,2029,Excel;SQL;Power BI;Statistics;Financial Modeling,Financial Analyst,"New York, NY",Spring 2027,Intermediate,Not specified,True
+S007,Information Technology,2027,Docker;AWS;Networking;Python;Linux,Cloud Engineer,"Tampa, FL",Summer 2027,Beginner,No,True
+S008,Computer Science,2028,Git;HTML;JavaScript;CSS,Frontend Developer,"Miami, FL",Fall 2027,Intermediate,Yes,True
+S009,Data Science & AI,2029,Power BI;SQL,Business Intelligence Analyst,"Fort Lauderdale, FL",Spring 2027,Beginner,Not specified,True
+S010,Information Technology,2027,Networking;Linux;Windows;Troubleshooting;Communication,IT Support,"Orlando, FL",Summer 2027,Intermediate,No,True
+S011,Data Science & AI,2028,Power BI;Tableau;Python;SQL;Excel,Data Analyst,Remote,Fall 2027,Beginner,Yes,True
+S012,Statistics,2029,R;SQL;Python;Machine Learning;Statistics,Data Scientist,"Atlanta, GA",Spring 2027,Intermediate,Not specified,True
+S013,Computer Science,2027,Python;Structured Query Language;Microsoft Excel,Software Engineer,"New York, NY",Summer 2027,Beginner,No,True
+S014,Cybersecurity,2028,Communication;Research,Cybersecurity Analyst,"Tampa, FL",Fall 2027,Intermediate,Yes,True
+S015,Marketing,2029,Marketing,Marketing Analyst,"Miami, FL",Spring 2027,Beginner,Not specified,True
